@@ -1,4 +1,4 @@
-# sample state
+
 {
     users: {
       1: {
