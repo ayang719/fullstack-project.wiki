@@ -8,3 +8,22 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+## Businesses
+| Column name | Data type | Details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+## Reviews
+| Column name | Data type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| business_id | integer   | not null, indexed, foreign key |
+| body        | string    | not null                       |
+| rating      | integer   | not null, between 1-5          |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
