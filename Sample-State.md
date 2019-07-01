@@ -1,4 +1,4 @@
-
+{{
 {
   entities: {
     users: {
@@ -77,4 +77,4 @@
     reviewForm: ["Rating cannot be blank"],
   }
   session: { currentUserID: 2 }
-}
+}}}
