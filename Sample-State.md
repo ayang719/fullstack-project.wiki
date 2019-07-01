@@ -1,5 +1,6 @@
 
 {
+  entities: {
     users: {
       1: {
         id: 1,
@@ -68,5 +69,12 @@
       }
     }
   }
-
-`
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username or password"],
+    reviewForm: ["Rating cannot be blank"],
+  }
+  session: { currentUserID: 2 }
+}
