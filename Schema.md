@@ -27,3 +27,12 @@
 | rating      | integer   | not null, between 1-5          |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+## Pictures
+| Column name | Data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| business_id | integer   | not null, indexed, foreign key |
+| image_url   | string    | not null, unique               |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
