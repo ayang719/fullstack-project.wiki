@@ -19,4 +19,5 @@
 **6. Map location and Map based search (07/11/2019, 2 days)**
    * The business page will show a map location
    * To search, moving the map will result in new searches
+
 **7. Production README (04/12/ 2019, 0.5 days)**
