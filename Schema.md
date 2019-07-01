@@ -35,6 +35,8 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | business_id | integer   | not null, indexed, foreign key |
+| poster_id   | integer   | not null, indexed, foreign key |
 | image_url   | string    | not null, unique               |
+| caption     | string    |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
