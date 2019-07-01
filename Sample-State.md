@@ -1,4 +1,4 @@
-{{
+{}
 {
     users: {
       1: {
@@ -138,5 +138,4 @@
         caption: "meh burger good fries"
       }
     }
-  }
-}}
+ }
