@@ -29,17 +29,20 @@
     businesses: {
       1: {
         id: 1,
-        name: "McDonald's"
+        name: "McDonald's",
+        tagIds: []
       },
 
       2: {
         id: 2,
-        name: "YoYo's"
+        name: "YoYo's",
+        tagIds: [1]
       },
 
       3: {
         id: 3,
-        name: "Safeway"
+        name: "Safeway",
+        tagIds: []
       }
     },
     reviews: {
@@ -67,6 +70,13 @@
         caption: "meh burger good fries"
       }
     }
+    tags: {
+        1: {
+            id: 1,
+            label: "Japanese",
+            business_id: "2"
+        }
+    }
   }
   ui: {
     loading: true/false
@@ -76,4 +86,3 @@
     reviewForm: ["Rating cannot be blank"],
   }
   session: { currentUserID: 2 }
-}
