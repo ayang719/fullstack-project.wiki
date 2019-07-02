@@ -64,7 +64,6 @@
         id: 1,
         business_id: 1,
         poster_id: 1,
-        image_url: "https://ichef.bbci.co.uk/news/660/cpsprodpb/17259/production/_105190849_macd2.jpg",
         caption: "meh burger good fries"
       }
     }
