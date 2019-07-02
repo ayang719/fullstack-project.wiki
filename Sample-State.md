@@ -4,21 +4,18 @@
     users: {
       1: {
         id: 1,
-        username: "ayang719",
         name: "Alex Yang",
         email: "alexy@gmail.com"
       },
 
       2: {
         id: 2,
-        username: "MelonBall",
         name: "Paul Cho",
         email: "pcho@gmail.com"
       },
 
       3: {
       id: 2,
-      username: "bestyelper",
       name: "John Smith",
       email: "johnsmith123412@yahoo.com"
       },
