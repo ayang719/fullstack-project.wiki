@@ -38,3 +38,12 @@
 | caption     | string    |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+##Tags
+| Column name | Data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key           |
+| label       | string    | not null              |
+| business_id | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
