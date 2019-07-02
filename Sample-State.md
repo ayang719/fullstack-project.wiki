@@ -5,24 +5,21 @@
       1: {
         id: 1,
         username: "ayang719",
-        first_name: "Alex",
-        last_name: "Yang",
+        name: "Alex Yang",
         email: "alexy@gmail.com"
       },
 
       2: {
         id: 2,
         username: "MelonBall",
-        first_name: "Paul",
-        last_name: "Cho",
+        name: "Paul Cho",
         email: "pcho@gmail.com"
       },
 
       3: {
       id: 2,
       username: "bestyelper",
-      first_name: "John",
-      last_name: "Smith",
+      name: "John Smith",
       email: "johnsmith123412@yahoo.com"
       },
     },
@@ -48,16 +45,16 @@
     reviews: {
       1: {
         id: 1,
-        author_id: 1,
-        business_id: 1,
+        authorId: 1,
+        businessId: 1,
         body: "Great Chicken Nuggets!!",
         rating: "4"
       },
 
       2: {
         id: 2,,
-        author_id: 2,
-        business_id: 2,
+        authorId: 2,
+        businessId: 2,
         body: "Great food for its price! Would recommend the curry special",
         rating: "5"
       }
@@ -65,8 +62,8 @@
     pictures: {
       1: {
         id: 1,
-        business_id: 1,
-        poster_id: 1,
+        businessId: 1,
+        posterId: 1,
         caption: "meh burger good fries"
       }
     }
@@ -74,7 +71,7 @@
         1: {
             id: 1,
             label: "Japanese",
-            business_id: "2"
+            businessId: "2"
         }
     }
   }
