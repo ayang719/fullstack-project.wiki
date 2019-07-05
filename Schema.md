@@ -15,6 +15,8 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
+| address     | string    | not null, indexed, unique |
+| phone_number| string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
@@ -29,15 +31,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Pictures
-| Column name | Data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| business_id | integer   | not null, indexed, foreign key |
-| poster_id   | integer   | not null, indexed, foreign key |
-| caption     | string    |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
 ## Tags
 | Column name | Data type | details               |
