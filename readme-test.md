@@ -8,3 +8,5 @@
 
 Clone of Yelp, a website for reviewing restaurants and other businesses.
 
+* Rails backend with React/Redux frontend
+
